@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-11-09T03:45:27Z",
-  "duration_s": 17.0,
+  "generated_at_utc": "2026-12-26T17:09:07Z",
+  "duration_s": 12.9,
   "sources": {
     "https://cdn.jsdelivr.net/gh/Pawdroid/Free-servers@main/sub": {
       "ok": true,
-      "lines": 20,
-      "parsed": 20
+      "lines": 17,
+      "parsed": 17
     },
     "https://cdn.jsdelivr.net/gh/mfuu/v2ray@master/v2ray": {
       "ok": false,
@@ -14,18 +14,18 @@
     },
     "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt": {
       "ok": true,
-      "lines": 519,
-      "parsed": 490
+      "lines": 619,
+      "parsed": 420
     },
     "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt": {
       "ok": true,
-      "lines": 454,
-      "parsed": 431
+      "lines": 586,
+      "parsed": 387
     },
     "https://raw.githubusercontent.com/ts-sf/fly/main/v2": {
       "ok": true,
-      "lines": 201,
-      "parsed": 201
+      "lines": 195,
+      "parsed": 195
     },
     "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity": {
       "ok": true,
@@ -43,40 +43,39 @@
       "parsed": 0
     }
   },
-  "parsed": 1492,
+  "parsed": 1369,
   "rejected": {
-    "parse_fail": 52,
+    "parse_fail": 398,
     "blocked_host": 0,
     "blocked_name": 0
   },
-  "duplicate_lines": 248,
-  "duplicate_endpoints": 394,
+  "duplicate_lines": 350,
+  "duplicate_endpoints": 322,
   "probe": {
-    "tcp_total": 804,
-    "tcp_alive": 639,
-    "udp_unverified": 46,
-    "alive_ratio": 0.7948,
+    "tcp_total": 675,
+    "tcp_alive": 548,
+    "udp_unverified": 22,
+    "alive_ratio": 0.8119,
     "enabled": true,
     "stable_rounds": 2,
-    "stable_kept": 508,
-    "stable_held_back": 177,
+    "stable_kept": 546,
+    "stable_held_back": 24,
     "stable_state": "output/alive.json"
   },
-  "final": 508,
+  "final": 546,
   "by_protocol": {
-    "vless": 182,
-    "vmess": 35,
-    "trojan": 47,
-    "ss": 197,
-    "hysteria2": 46,
-    "ssr": 1
+    "vless": 102,
+    "vmess": 112,
+    "trojan": 7,
+    "ss": 303,
+    "hysteria2": 22
   },
   "encrypted_output": "skipped",
   "remark_prefix": "科技共享-开源节点",
   "clients": {
-    "clash_nodes": 507,
-    "clash_kb": 120.1,
-    "singbox_nodes": 507,
-    "singbox_kb": 164.3
+    "clash_nodes": 546,
+    "clash_kb": 124.9,
+    "singbox_nodes": 546,
+    "singbox_kb": 167.0
   }
 }
